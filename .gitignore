@@ -1,0 +1,10 @@
+voices/**/voice_id.txt
+out/
+.env
+
+.venv
+__pycache__/
+*.pyc
+.DS_Store
+*.wav
+

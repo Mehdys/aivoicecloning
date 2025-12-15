@@ -1,0 +1,14 @@
+sounddevice
+soundfile
+numpy==1.26.4
+scipy
+faster-whisper
+requests
+google-genai
+typing-extensions
+pytest
+typer
+rich
+pydantic>=2
+pydantic-settings>=2
+
